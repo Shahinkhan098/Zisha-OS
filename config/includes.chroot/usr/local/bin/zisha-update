@@ -38,6 +38,9 @@ if command -v google-chrome-stable >/dev/null 2>&1; then
     update-alternatives --set gnome-www-browser /usr/bin/google-chrome-stable || true
 fi
 
+# Audio & Internal DMIC Microphone Support (Intel SOF / UCM2)
+apt-get install -y alsa-ucm-conf firmware-sof-signed || true
+
 # KeePassXC (Offline Password & Secret Vault)
 apt-get install -y keepassxc || true
 

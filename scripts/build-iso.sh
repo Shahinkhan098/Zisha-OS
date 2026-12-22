@@ -87,6 +87,8 @@ firmware-iwlwifi
 firmware-realtek
 firmware-atheros
 firmware-brcm80211
+firmware-sof-signed
+alsa-ucm-conf
 intel-microcode
 amd64-microcode
 cryptsetup

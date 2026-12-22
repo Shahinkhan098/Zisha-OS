@@ -23,6 +23,8 @@ apt-get install -y --no-install-recommends \
     pavucontrol \
     pulseaudio \
     alsa-utils \
+    alsa-ucm-conf \
+    firmware-sof-signed \
     blueman \
     papirus-icon-theme \
     arc-theme \
