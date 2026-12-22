@@ -137,7 +137,7 @@ FORBIDDEN_PATTERNS=(
 STAGED_DIFF=$(git diff --cached --diff-filter=ACM -U0)
 
 for PATTERN in "${FORBIDDEN_PATTERNS[@]}"; do
-    if echo "$STAGED_DIFF" | grep -E -q "$PATTERN"; then
+    if echo "$STAGED_DIFF" | grep -E -q -e "$PATTERN"; then
         echo "=================================================================="
         echo " [Zisha OS Security Alert] BLOCKED GIT COMMIT!"
         echo " A potential API Key or Private Key matching ($PATTERN)"
